@@ -1,0 +1,37 @@
+{
+    "name": "NgoLateJoinDiff",
+    "rootNamespace": "NgoLateJoinDiff",
+    "references": [
+        "Unity.Netcode.Runtime",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_TESTS_FRAMEWORK"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.test-framework",
+            "expression": "",
+            "define": "UNITY_TESTS_FRAMEWORK"
+        },
+        {
+            "name": "com.unity.modules.physics",
+            "expression": "",
+            "define": "NGO_LATE_JOIN_DIFF_PHYSICS"
+        },
+        {
+            "name": "com.unity.modules.physics2d",
+            "expression": "",
+            "define": "NGO_LATE_JOIN_DIFF_PHYSICS2D"
+        }
+    ],
+    "noEngineReferences": false
+}

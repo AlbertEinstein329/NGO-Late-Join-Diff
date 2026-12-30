@@ -1,0 +1,18 @@
+# What Unity and the IDEs generate in the test project
+/TestProject~/Library/
+/TestProject~/Temp/
+/TestProject~/Logs/
+/TestProject~/UserSettings/
+/TestProject~/obj/
+/TestProject~/*.csproj
+/TestProject~/*.sln
+/TestProject~/*.slnx
+/TestProject~/.vs/
+/TestProject~/.idea/
+/TestProject~/.vscode/
+
+# Copied there from Samples~ by the tests workflow
+/TestProject~/Assets/Samples/
+/TestProject~/Assets/Samples.meta
+
+.DS_Store

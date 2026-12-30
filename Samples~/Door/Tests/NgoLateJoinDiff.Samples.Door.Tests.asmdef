@@ -1,0 +1,24 @@
+{
+    "name": "NgoLateJoinDiff.Samples.Door.Tests",
+    "rootNamespace": "NgoLateJoinDiff.Samples.Door.Tests",
+    "references": [
+        "NgoLateJoinDiff",
+        "NgoLateJoinDiff.Samples.Door",
+        "Unity.Netcode.Runtime",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

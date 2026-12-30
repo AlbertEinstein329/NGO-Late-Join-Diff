@@ -1,0 +1,34 @@
+{
+  "name": "com.alberteinstein329.ngo-late-join-diff",
+  "displayName": "NGO Late-Join Diff",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Finds what a client that joins late sees differently. Runs a server, an early client and a late client in one process, and compares both clients NetworkObject by NetworkObject. For Netcode for GameObjects 2.x.",
+  "keywords": [
+    "netcode",
+    "ngo",
+    "multiplayer",
+    "late join",
+    "desync",
+    "testing"
+  ],
+  "author": {
+    "name": "AlbertEinstein329",
+    "url": "https://github.com/AlbertEinstein329"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/AlbertEinstein329/NGO-Late-Join-Diff#readme",
+  "changelogUrl": "https://github.com/AlbertEinstein329/NGO-Late-Join-Diff/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/AlbertEinstein329/NGO-Late-Join-Diff/blob/main/LICENSE",
+  "dependencies": {
+    "com.unity.netcode.gameobjects": "2.0.0",
+    "com.unity.test-framework": "1.4.6"
+  },
+  "samples": [
+    {
+      "displayName": "Door",
+      "description": "A door that looks closed to clients that join late, the same door fixed, and the tests that tell them apart.",
+      "path": "Samples~/Door"
+    }
+  ]
+}

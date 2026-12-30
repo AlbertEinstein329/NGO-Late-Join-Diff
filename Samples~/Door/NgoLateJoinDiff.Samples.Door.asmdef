@@ -1,0 +1,16 @@
+{
+    "name": "NgoLateJoinDiff.Samples.Door",
+    "rootNamespace": "NgoLateJoinDiff.Samples.Door",
+    "references": [
+        "Unity.Netcode.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
