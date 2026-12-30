@@ -79,6 +79,7 @@ public class ChestLateJoinTests : LateJoinTest
 
 | To... | Write |
 |---|---|
+| Use several prefabs (pass every one that will be spawned) | `yield return StartServerAndEarlyClient(chestPrefab, keyPrefab);` |
 | Act as client A, for example to send an RPC | `CopyOn(EarlyClient, chest.NetworkObject).GetComponent<Chest>().OpenRpc();` |
 | Let a change reach client A before you make the next one | `yield return Settle();` |
 | Give slow effects or animations more time | `protected override float SettleSeconds => 2f;` |
@@ -112,7 +113,7 @@ These are ordinary Play Mode tests, so they run anywhere your Unity tests run. W
 ## Limits
 
 - **Not compared yet:** position, Animator, UI (`Canvas`, `Image`) and the fields of your own scripts.
-- **Only prefabs that the test spawns.** NGO's scene management is off during the test, so objects placed in a scene are not compared.
+- **Only objects that are spawned during the test**, by the test or by your game's code. NGO's scene management is off, so objects placed in a scene are not compared.
 - **The test starts in an empty scene.** If your prefab needs a manager or a camera, create it first.
 - **The three copies share one process.** The server's, A's and B's copies of an object sit in the same place of the same physics world, and share your static fields and singletons.
 - **`NetworkManager.Singleton`** is the right instance inside NGO's callbacks (`OnNetworkSpawn`, `OnValueChanged`, RPCs, ticks). In `Update` and in coroutines it is always the server, so use the `NetworkManager` property of your NetworkBehaviour there.
